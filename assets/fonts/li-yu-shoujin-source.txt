@@ -1,0 +1,14 @@
+Li Yu Shoujin   李宇
+
+这是为李宇个人网站主标题绘制的两个字形，保留了李（U+674E）、宇（U+5B87）的常用字符编码。
+字形参考宋徽宗赵佶的《楷书千字文卷》，分别取意于“果珍李柰”和“宇宙洪荒”。
+为适应横排标题和小屏幕，重新勾绘笔画，调整笔画粗细、字面和间距。
+
+This site-specific WOFF2 contains two newly drawn glyphs inspired by Emperor Huizong's
+Thousand Character Classic in regular script, dated 1104. The design adapts the
+brush gestures for a horizontal title and small screen sizes.
+
+上海博物馆藏品介绍
+https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000521
+故宫博物院「瘦金体」
+https://www.dpm.org.cn/lemmas/240404.html
