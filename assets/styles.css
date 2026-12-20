@@ -327,6 +327,15 @@ ul, ol { padding-left: 1.25em; }
 .footer-email { display: inline-flex; align-items: center; gap: 10px; font-size: 1rem; }
 .footer-signature a:is(:hover, :focus-visible) { color: #ffb09a; text-decoration: underline; }
 
+/* Keep the count quiet and reserve its line while it loads. */
+.footer-contact { display: grid; justify-items: end; gap: 3px; }
+.footer-visitors {
+  color: #bab2a7; font: 400 .75rem/1.5 var(--sans);
+  font-variant-numeric: tabular-nums; letter-spacing: .015em;
+}
+.footer-visitors span { margin-inline-start: .24em; color: #ded5c9; }
+.footer-visitors[hidden] { display: block; visibility: hidden; }
+
 /* Site search */
 .search-dialog {
   color: var(--ink); border: 0; background: var(--paper) var(--grain);
@@ -524,7 +533,8 @@ html:has(dialog[open]) { overflow: hidden; }
   .footer-inner { flex-direction: column; gap: 15px; align-items: flex-start; }
   .footer-signature { font-size: 1.26rem; --logo-gap: 13px; }
   .footer-signature small { font-size: .8rem; }
-  .footer-email { margin-left: 58px; }
+  .footer-inner > .footer-email, .footer-contact { margin-left: 58px; }
+  .footer-contact { justify-items: start; }
   .search-dialog { max-height: 83svh; }
   .search-dialog-heading h2 { font-size: 1.7rem; }
   .search-dialog-inner { padding: 15px 18px; }
